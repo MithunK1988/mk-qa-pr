@@ -1,0 +1,53 @@
+{
+  "serializerVersion": 1,
+  "languages": [
+    {
+      "code": "en",
+      "default": true
+    }
+  ],
+  "nodes": [
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "pr-docs/README.md"
+        }
+      ],
+      "children": [
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "pr-docs/pr-a.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "pr-docs/pr-b.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "pr-docs/pr-c.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
