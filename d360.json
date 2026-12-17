@@ -56,6 +56,16 @@
               "path": "pr-docs/g1-rules-a-1.md"
             }
           ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
+              "path": "pr-docs/rs-status-b.md"
+            }
+          ]
         }
       ]
     }
